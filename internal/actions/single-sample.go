@@ -6,8 +6,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/usace-cloud-compute/cc-go-sdk"
-	"github.com/usace-cloud-compute/fragility-curves/internal/compute"
+	"github.com/fema-ffrd/cc-go-sdk"
+	"github.com/fema-ffrd/fragility-curves/internal/compute"
 )
 
 const (

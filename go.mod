@@ -1,4 +1,4 @@
-module github.com/usace-cloud-compute/fragility-curves
+module github.com/fema-ffrd/fragility-curves
 
 go 1.23.0
 
@@ -6,7 +6,7 @@ toolchain go1.23.6
 
 require (
 	github.com/HydrologicEngineeringCenter/go-statistics v0.0.0-20240126145250-a17483ae0981
-	github.com/usace-cloud-compute/cc-go-sdk v0.0.0-20251110180756-cac3686e146b
+	github.com/fema-ffrd/cc-go-sdk v0.0.0-20260109145353-43b08854672e
 )
 
 require (
@@ -45,3 +45,5 @@ require (
 )
 
 require gonum.org/v1/gonum v0.16.0 // indirect
+
+exclude github.com/fema-ffrd/cc-go-sdk v0.0.0-20251124210849-b455e063a7ea
